@@ -1,0 +1,1572 @@
+{
+ "comparisons": 132,
+ "cases_each": [
+  1000
+ ],
+ "real_drops": 67,
+ "by_size": {
+  "20": {
+   "average": {
+    "drop_caught": 0.872,
+    "drop_called_fine": 0.128,
+    "false_alarm": 0.361,
+    "same_called_fine": 0.639
+   },
+   "separate": {
+    "drop_caught": 0.48,
+    "drop_called_fine": 0.019,
+    "false_alarm": 0.015,
+    "same_called_fine": 0.068
+   },
+   "promptpin": {
+    "drop_caught": 0.469,
+    "drop_called_fine": 0.0,
+    "false_alarm": 0.007,
+    "same_called_fine": 0.008
+   }
+  },
+  "50": {
+   "average": {
+    "drop_caught": 0.938,
+    "drop_called_fine": 0.062,
+    "false_alarm": 0.407,
+    "same_called_fine": 0.593
+   },
+   "separate": {
+    "drop_caught": 0.615,
+    "drop_called_fine": 0.001,
+    "false_alarm": 0.017,
+    "same_called_fine": 0.032
+   },
+   "promptpin": {
+    "drop_caught": 0.63,
+    "drop_called_fine": 0.0,
+    "false_alarm": 0.012,
+    "same_called_fine": 0.021
+   }
+  },
+  "100": {
+   "average": {
+    "drop_caught": 0.971,
+    "drop_called_fine": 0.029,
+    "false_alarm": 0.43,
+    "same_called_fine": 0.57
+   },
+   "separate": {
+    "drop_caught": 0.675,
+    "drop_called_fine": 0.0,
+    "false_alarm": 0.016,
+    "same_called_fine": 0.035
+   },
+   "promptpin": {
+    "drop_caught": 0.756,
+    "drop_called_fine": 0.001,
+    "false_alarm": 0.013,
+    "same_called_fine": 0.069
+   }
+  },
+  "200": {
+   "average": {
+    "drop_caught": 0.989,
+    "drop_called_fine": 0.011,
+    "false_alarm": 0.452,
+    "same_called_fine": 0.548
+   },
+   "separate": {
+    "drop_caught": 0.719,
+    "drop_called_fine": 0.0,
+    "false_alarm": 0.016,
+    "same_called_fine": 0.042
+   },
+   "promptpin": {
+    "drop_caught": 0.851,
+    "drop_called_fine": 0.002,
+    "false_alarm": 0.015,
+    "same_called_fine": 0.221
+   }
+  },
+  "500": {
+   "average": {
+    "drop_caught": 0.998,
+    "drop_called_fine": 0.002,
+    "false_alarm": 0.465,
+    "same_called_fine": 0.535
+   },
+   "separate": {
+    "drop_caught": 0.82,
+    "drop_called_fine": 0.0,
+    "false_alarm": 0.015,
+    "same_called_fine": 0.081
+   },
+   "promptpin": {
+    "drop_caught": 0.958,
+    "drop_called_fine": 0.001,
+    "false_alarm": 0.019,
+    "same_called_fine": 0.431
+   }
+  }
+ },
+ "interval_holds_the_truth": {
+  "20": 0.99,
+  "50": 0.982,
+  "100": 0.973,
+  "200": 0.968,
+  "500": 0.962
+ },
+ "drops_of_the_stated_size_caught": 0.817,
+ "that_check_used": 1982,
+ "rows": [
+  {
+   "name": [
+    "civil_comments",
+    "anthropic_stanford-online-all-v4-s3",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.09100000000000003,
+   "low": -0.11435085668627777,
+   "high": -0.06728586986062841,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "anthropic_stanford-online-all-v4-s3",
+    "Label the parts I and O"
+   ],
+   "change": -0.35,
+   "low": -0.38106809594841695,
+   "high": -0.3175346984627607,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "anthropic_stanford-online-all-v4-s3",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.122,
+   "low": -0.1474951649526993,
+   "high": -0.0960178090991969,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "anthropic_stanford-online-all-v4-s3",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.513,
+   "low": -0.5430493519318179,
+   "high": -0.4809027438765653,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_bloom",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.05400000000000005,
+   "low": -0.07336351296388675,
+   "high": -0.0344209181738378,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_bloom",
+    "Label the parts I and O"
+   ],
+   "change": 0.0020000000000000018,
+   "low": -0.023357020855183434,
+   "high": 0.027349036823247307,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_bloom",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.04700000000000004,
+   "low": 0.02353194799173942,
+   "high": 0.07028042725776157,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_bloom",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.748,
+   "low": -0.7735834906328218,
+   "high": -0.7194304814230663,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_glm",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.0,
+   "low": -0.0027662750985023503,
+   "high": 0.0027662750985023503,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_glm",
+    "Label the parts I and O"
+   ],
+   "change": 0.0,
+   "low": -0.0027662750985023503,
+   "high": 0.0027662750985023503,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_glm",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.0,
+   "low": -0.0027662750985023503,
+   "high": 0.0027662750985023503,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_glm",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.892,
+   "low": -0.9097726601180322,
+   "high": -0.8706664616384548,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_gpt-j-6b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.006999999999999992,
+   "low": -0.014549425184016182,
+   "high": 0.0005773692957926303,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_gpt-j-6b",
+    "Label the parts I and O"
+   ],
+   "change": -0.011999999999999997,
+   "low": -0.02024167776546827,
+   "high": -0.0037104180429149616,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_gpt-j-6b",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.638,
+   "low": 0.5984074724353682,
+   "high": 0.675045621377007,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_gpt-j-6b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.124,
+   "low": -0.14432870027033037,
+   "high": -0.1031762897496297,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_gpt-neox-20b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.01200000000000001,
+   "low": -0.021922391387402172,
+   "high": -0.002029704420981061,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_gpt-neox-20b",
+    "Label the parts I and O"
+   ],
+   "change": -0.022000000000000006,
+   "low": -0.03183695104680481,
+   "high": -0.012075224601897786,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_gpt-neox-20b",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.022000000000000006,
+   "low": -0.0322168741461411,
+   "high": -0.0116953015025615,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_gpt-neox-20b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.135,
+   "low": -0.15605162799859823,
+   "high": -0.11340944984571315,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_opt-175b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.0,
+   "low": -0.0027662750985023503,
+   "high": 0.0027662750985023503,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_opt-175b",
+    "Label the parts I and O"
+   ],
+   "change": 0.02700000000000001,
+   "low": 0.016183830151745494,
+   "high": 0.03770838541711678,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_opt-175b",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.009000000000000008,
+   "low": 0.00142672086217927,
+   "high": 0.016537350994108156,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_opt-175b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.108,
+   "low": -0.12718381975730259,
+   "high": -0.08838504251814652,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_opt-66b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.112,
+   "low": -0.13148128288112498,
+   "high": -0.09207161133045186,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_opt-66b",
+    "Label the parts I and O"
+   ],
+   "change": -0.112,
+   "low": -0.13148128288112498,
+   "high": -0.09207161133045186,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_opt-66b",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.112,
+   "low": -0.13148128288112498,
+   "high": -0.09207161133045186,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_opt-66b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.112,
+   "low": -0.13148128288112498,
+   "high": -0.09207161133045186,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_t0pp",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.7969999999999999,
+   "low": -0.820539605828619,
+   "high": -0.7702787574448342,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_t0pp",
+    "Label the parts I and O"
+   ],
+   "change": 0.02300000000000002,
+   "low": 0.012516752964260927,
+   "high": 0.0333914306684736,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_t0pp",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.0,
+   "low": -0.010350453656160132,
+   "high": 0.010350453656160132,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_t0pp",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.866,
+   "low": -0.8856579052326271,
+   "high": -0.8428850089390295,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_t5-11b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.361,
+   "low": 0.3185582199190048,
+   "high": 0.4020006623165242,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_t5-11b",
+    "Label the parts I and O"
+   ],
+   "change": 0.148,
+   "low": 0.12189213705345381,
+   "high": 0.17351704458327272,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_t5-11b",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.06400000000000003,
+   "low": 0.041068333229282446,
+   "high": 0.08667617774876146,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_t5-11b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.208,
+   "low": -0.23284914337216234,
+   "high": -0.18232051730648036,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_ul2",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.066,
+   "low": -0.08865040691741802,
+   "high": -0.04308612002868978,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_ul2",
+    "Label the parts I and O"
+   ],
+   "change": 0.04799999999999999,
+   "low": 0.015307856234155169,
+   "high": 0.08050052699937776,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_ul2",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.03600000000000003,
+   "low": -0.06799227851681901,
+   "high": -0.0038640089083306906,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_ul2",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.322,
+   "low": -0.3504046857653251,
+   "high": -0.29230988509295835,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_yalm",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.19599999999999995,
+   "low": -0.22576376182304408,
+   "high": -0.1654538030472154,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_yalm",
+    "Label the parts I and O"
+   ],
+   "change": -0.21299999999999997,
+   "low": -0.24517241568267426,
+   "high": -0.17997728491612816,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_yalm",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.052999999999999936,
+   "low": -0.07749669520375578,
+   "high": -0.02829172794993684,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "civil_comments",
+    "together_yalm",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.688,
+   "low": -0.7154810510829451,
+   "high": -0.657772441931027,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "anthropic_stanford-online-all-v4-s3",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.0040000000000000036,
+   "low": -0.005587453694491991,
+   "high": 0.013571485630619735,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "anthropic_stanford-online-all-v4-s3",
+    "Label the parts I and O"
+   ],
+   "change": 0.016999999999999904,
+   "low": 0.006126014326404828,
+   "high": 0.02780612140213809,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "anthropic_stanford-online-all-v4-s3",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.013999999999999901,
+   "low": 0.004035699081814418,
+   "high": 0.02390841269463269,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "anthropic_stanford-online-all-v4-s3",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.93,
+   "low": -0.9443714409716435,
+   "high": -0.9119159841780571,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_bloom",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.0010000000000000009,
+   "low": -0.004176853901696987,
+   "high": 0.0061728618857289225,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_bloom",
+    "Label the parts I and O"
+   ],
+   "change": -0.030999999999999917,
+   "low": -0.045581222480457234,
+   "high": -0.016295025024532783,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_bloom",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.017999999999999905,
+   "low": -0.028619914111831766,
+   "high": -0.007308229600743083,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_bloom",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.95,
+   "low": -0.9621140127762482,
+   "high": -0.934093572054091,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_glm",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.007000000000000006,
+   "low": -0.0010673723147346563,
+   "high": 0.01503942820295821,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_glm",
+    "Label the parts I and O"
+   ],
+   "change": 0.008000000000000007,
+   "low": -0.0015858662306199919,
+   "high": 0.01755393010287548,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_glm",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.006000000000000005,
+   "low": -0.0054115926458285,
+   "high": 0.017387640550020116,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_glm",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.957,
+   "low": -0.9682083593279428,
+   "high": -0.9419712813906201,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_gpt-j-6b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.0050000000000000044,
+   "low": -0.01203589420923818,
+   "high": 0.002055854289078501,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_gpt-j-6b",
+    "Label the parts I and O"
+   ],
+   "change": -0.008000000000000007,
+   "low": -0.017945719987985012,
+   "high": 0.0019776561157295244,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_gpt-j-6b",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.0040000000000000036,
+   "low": -0.013571485630619735,
+   "high": 0.005587453694491991,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_gpt-j-6b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.946,
+   "low": -0.9586011255547092,
+   "high": -0.9296224273395023,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_gpt-neox-20b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.0050000000000000044,
+   "low": -0.012559473167250541,
+   "high": 0.0025794332470908607,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_gpt-neox-20b",
+    "Label the parts I and O"
+   ],
+   "change": -0.020999999999999908,
+   "low": -0.03211956340840581,
+   "high": -0.009796604256264841,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_gpt-neox-20b",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.0119999999999999,
+   "low": -0.02152997226883942,
+   "high": -0.002422123539543814,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_gpt-neox-20b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.948,
+   "low": -0.9603601186284481,
+   "high": -0.9318554502338274,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_opt-175b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.0020000000000000018,
+   "low": -0.008180352378965437,
+   "high": 0.004188336410901565,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_opt-175b",
+    "Label the parts I and O"
+   ],
+   "change": -0.02499999999999991,
+   "low": -0.039636942790442845,
+   "high": -0.010263256810355555,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_opt-175b",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.0010000000000000009,
+   "low": -0.012569997990823688,
+   "high": 0.010573990006791751,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_opt-175b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.95,
+   "low": -0.9621140127762482,
+   "high": -0.934093572054091,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_opt-66b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.92,
+   "low": -0.9353601858335366,
+   "high": -0.9009671594758445,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_opt-66b",
+    "Label the parts I and O"
+   ],
+   "change": -0.92,
+   "low": -0.9353601858335366,
+   "high": -0.9009671594758445,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_opt-66b",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.92,
+   "low": -0.9353601858335366,
+   "high": -0.9009671594758445,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_opt-66b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.92,
+   "low": -0.9353601858335366,
+   "high": -0.9009671594758445,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_t0pp",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.009000000000000008,
+   "low": -0.016012719239557695,
+   "high": -0.001951352616729728,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_t0pp",
+    "Label the parts I and O"
+   ],
+   "change": 0.023999999999999994,
+   "low": 0.0076539281170775846,
+   "high": 0.04025026349968888,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_t0pp",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.133,
+   "low": 0.11136549828677944,
+   "high": 0.15410356358946808,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_t0pp",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.181,
+   "low": -0.20461966263532205,
+   "high": -0.15665778247445838,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_t5-11b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.272,
+   "low": -0.29954286265829855,
+   "high": -0.24337130899838813,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_t5-11b",
+    "Label the parts I and O"
+   ],
+   "change": -0.07,
+   "low": -0.09010421443328248,
+   "high": -0.04961634444895304,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_t5-11b",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.07300000000000001,
+   "low": -0.09096036356055069,
+   "high": -0.05474821927378064,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_t5-11b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.312,
+   "low": -0.34044619689929195,
+   "high": -0.28230829411867214,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_ul2",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.07,
+   "low": -0.08612138713634264,
+   "high": -0.05359917174589289,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_ul2",
+    "Label the parts I and O"
+   ],
+   "change": 0.0050000000000000044,
+   "low": -0.011489069930814746,
+   "high": 0.021469109850974426,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_ul2",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.019999999999999962,
+   "low": 0.010062998847159272,
+   "high": 0.029857160833479453,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_ul2",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.20600000000000002,
+   "low": -0.23106625375175988,
+   "high": -0.18011139095881895,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_yalm",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.15900000000000003,
+   "low": 0.13426961353580716,
+   "high": 0.1830956559252707,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_yalm",
+    "Label the parts I and O"
+   ],
+   "change": 0.15300000000000002,
+   "low": 0.12721800372333592,
+   "high": 0.17817121783355033,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_yalm",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.15800000000000003,
+   "low": 0.133013098847384,
+   "high": 0.18235616262966192,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "imdb",
+    "together_yalm",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.776,
+   "low": -0.8004765829492152,
+   "high": -0.7484256126595673,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "anthropic_stanford-online-all-v4-s3",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.0028090368116684417,
+   "low": -0.007363439481512,
+   "high": 0.012970299385041944,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "anthropic_stanford-online-all-v4-s3",
+    "Label the parts I and O"
+   ],
+   "change": -0.006010077100676914,
+   "low": -0.017958479212709728,
+   "high": 0.005962317335111122,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "anthropic_stanford-online-all-v4-s3",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.013663361188930634,
+   "low": 0.0011691077295789831,
+   "high": 0.026103070292238646,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "anthropic_stanford-online-all-v4-s3",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.41041003094795847,
+   "low": -0.4330081870703222,
+   "high": -0.3861735114285968,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_bloom",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.023938916834575497,
+   "low": 0.012053240721934182,
+   "high": 0.035729028408955046,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_bloom",
+    "Label the parts I and O"
+   ],
+   "change": -0.013950507442938354,
+   "low": -0.027687292485436048,
+   "high": -0.0001580317519657426,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_bloom",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.01651124699124773,
+   "low": 0.000574989289723514,
+   "high": 0.03238159153113024,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_bloom",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.40272540542949004,
+   "low": -0.42734009629387515,
+   "high": -0.37650302831588534,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_glm",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.0021067735073739824,
+   "low": -0.005604196651974451,
+   "high": 0.009809333393239892,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_glm",
+    "Label the parts I and O"
+   ],
+   "change": -0.022373583033021838,
+   "low": -0.033074888398007776,
+   "high": -0.011582961967305256,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_glm",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.0027569344615263613,
+   "low": -0.015475828583968024,
+   "high": 0.009972965387308446,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_glm",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.40868608147477836,
+   "low": -0.43239211513839015,
+   "high": -0.38334856644799387,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_gpt-j-6b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.006999888964573597,
+   "low": -0.016636058444536986,
+   "high": 0.002664224183911135,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_gpt-j-6b",
+    "Label the parts I and O"
+   ],
+   "change": -0.03321752592579463,
+   "low": -0.048580861494803514,
+   "high": -0.017721585462870483,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_gpt-j-6b",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.07116372683631261,
+   "low": -0.09169406576211314,
+   "high": -0.050349301176634664,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_gpt-j-6b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.3684843313150655,
+   "low": -0.39304652127404094,
+   "high": -0.34245114602149906,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_gpt-neox-20b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.0005198022934035373,
+   "low": -0.012027702130208023,
+   "high": 0.010990172602456574,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_gpt-neox-20b",
+    "Label the parts I and O"
+   ],
+   "change": -0.01800056772314118,
+   "low": -0.03506001491849553,
+   "high": -0.0008692619740016082,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_gpt-neox-20b",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.02343977240924011,
+   "low": -0.04056293533754808,
+   "high": -0.006223037535186406,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_gpt-neox-20b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.3749096327528897,
+   "low": -0.3985814243035075,
+   "high": -0.34974119596174125,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_opt-175b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.01121103064773643,
+   "low": 0.0012174679635064637,
+   "high": 0.02115983871860211,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_opt-175b",
+    "Label the parts I and O"
+   ],
+   "change": -0.0030279020342379726,
+   "low": -0.016474232687019245,
+   "high": 0.0104305160518136,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_opt-175b",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.0028224976621409326,
+   "low": -0.018436814092467398,
+   "high": 0.012803086223922558,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_opt-175b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.3884052331643038,
+   "low": -0.4126231537586547,
+   "high": -0.36263679267708143,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_opt-66b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.012799686523022547,
+   "low": 0.0019164987213291552,
+   "high": 0.02363177777172984,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_opt-66b",
+    "Label the parts I and O"
+   ],
+   "change": -0.00849053907992503,
+   "low": -0.022519706961653993,
+   "high": 0.005572523169388513,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_opt-66b",
+    "Label the parts Input and Output"
+   ],
+   "change": 0.018653929497907007,
+   "low": 0.0014688259067827253,
+   "high": 0.035764566304608586,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_opt-66b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.3807070647791912,
+   "low": -0.40546718086943917,
+   "high": -0.35442716000718993,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_t0pp",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.0017919275894561215,
+   "low": -0.005391956567565177,
+   "high": 0.0018152547922036992,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_t0pp",
+    "Label the parts I and O"
+   ],
+   "change": -0.02962125392536971,
+   "low": -0.04107632887866877,
+   "high": -0.018047930453406434,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_t0pp",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.013988667740079092,
+   "low": -0.02412889065797127,
+   "high": -0.00379260183719652,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_t0pp",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.04008861032005348,
+   "low": -0.05298571247626489,
+   "high": -0.02703147379130691,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_t5-11b",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.03540318490780614,
+   "low": -0.051595112553851505,
+   "high": -0.019069927182288438,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_t5-11b",
+    "Label the parts I and O"
+   ],
+   "change": -0.015325010857365595,
+   "low": -0.02956931798494213,
+   "high": -0.0010195260417355662,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_t5-11b",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.004119139365368341,
+   "low": -0.019574921759398727,
+   "high": 0.011353086698783321,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_t5-11b",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.4205717276307034,
+   "low": -0.4441422760435888,
+   "high": -0.3953222501654,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_ul2",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": 0.02625015471906117,
+   "low": 0.01480952118897611,
+   "high": 0.0375859972123435,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_ul2",
+    "Label the parts I and O"
+   ],
+   "change": -0.2041661765286304,
+   "low": -0.22741999977712604,
+   "high": -0.18009731864329395,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_ul2",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.03098415619897904,
+   "low": -0.04788739590609983,
+   "high": -0.013957227245554978,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_ul2",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.22567903606791212,
+   "low": -0.25158179704084105,
+   "high": -0.1988753607793428,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_yalm",
+    "Say \"I am an expert AI assistant\" first"
+   ],
+   "change": -0.0003346873603412015,
+   "low": -0.0064914969107039465,
+   "high": 0.005823458267308312,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_yalm",
+    "Label the parts I and O"
+   ],
+   "change": -0.01003118671504205,
+   "low": -0.023345097097481143,
+   "high": 0.0033227683249420995,
+   "kind": "other"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_yalm",
+    "Label the parts Input and Output"
+   ],
+   "change": -0.086727784493874,
+   "low": -0.10480940705553568,
+   "high": -0.06829994323163799,
+   "kind": "drop"
+  },
+  {
+   "name": [
+    "natural_qa",
+    "together_yalm",
+    "Wrap the parts in HTML tags"
+   ],
+   "change": -0.08574607558917713,
+   "low": -0.1028281213183385,
+   "high": -0.06832173015706498,
+   "kind": "drop"
+  }
+ ]
+}
