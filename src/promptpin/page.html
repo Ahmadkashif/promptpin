@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>promptpin</title>
+<style>
+:root { --bg:#fbf7ef; --ink:#23201a; --soft:#6d665a; --line:#ddd5c5; --broke:#b8432b; --fixed:#1f7a6d; --flat:#8d8573; --zone:#efe6d2; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 Charter, "Bitstream Charter", Georgia, "Noto Serif", serif; }
+main { max-width:1060px; margin:0 auto; padding:36px 24px 60px; }
+h1 { font-size:clamp(1.6rem, 4.4vw, 2.6rem); line-height:1.12; margin:0 0 10px; font-weight:600; max-width:26ch; }
+h1 .b, .b { color:var(--broke); } h1 .f, .f { color:var(--fixed); }
+h2 { font-size:1.15rem; margin:36px 0 8px; }
+p { max-width:66ch; margin:0 0 10px; } .soft { color:var(--soft); }
+.num { font-variant-numeric:tabular-nums lining-nums; }
+.pile { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:0; margin:22px 0 6px; }
+.pile > div { padding:0 14px; } .pile > div:first-child { border-right:2px solid var(--ink); text-align:right; }
+.pile strong { display:block; font-size:1.05rem; margin-bottom:6px; }
+.dots { display:flex; flex-wrap:wrap; gap:3px; } .pile > div:first-child .dots { flex-direction:row-reverse; }
+.dots i { width:9px; height:9px; border-radius:50%; background:var(--fixed); } .pile > div:first-child .dots i { background:var(--broke); }
+.small { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:14px; margin:12px 0; }
+.small div { border-top:3px solid var(--broke); padding-top:8px; } .small b { font-size:1.7rem; display:block; line-height:1.1; }
+.rows { list-style:none; margin:0; padding:0; }
+.rows button { display:grid; grid-template-columns:minmax(0,360px) minmax(0,1fr) 140px; gap:14px; align-items:center; width:100%; text-align:left; font:inherit; color:inherit; background:none; border:0; border-bottom:1px solid var(--line); padding:7px 6px; cursor:pointer; }
+.rows button:hover { background:#f4eddd; } .rows button[aria-pressed=true] { background:var(--ink); color:var(--bg); }
+.rows button:focus-visible, summary:focus-visible { outline:3px solid var(--fixed); outline-offset:1px; }
+.bar { position:relative; height:16px; background:linear-gradient(var(--zone),var(--zone)) no-repeat; border-radius:2px; }
+.rows button[aria-pressed=true] .bar { background-color:#3b372e; }
+.bar u { position:absolute; top:6px; height:4px; border-radius:2px; } .bar s { position:absolute; top:3px; width:10px; height:10px; margin-left:-5px; border-radius:50%; }
+.bar em { position:absolute; top:-7px; bottom:-7px; width:1px; background:currentColor; opacity:.55; }
+.worse { background:var(--broke); } .better { background:var(--fixed); } .flat { background:var(--flat); }
+.tag { font-size:.86rem; }
+table { border-collapse:collapse; width:100%; font-size:.93rem; } td, th { text-align:left; vertical-align:top; padding:7px 10px 7px 0; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+table.num td:not(:first-child), table.num th:not(:first-child), td.num { white-space:nowrap; }
+th { white-space:nowrap; font-weight:600; color:var(--soft); }
+.two { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:32px; }
+summary { cursor:pointer; color:var(--soft); }
+footer { margin-top:40px; border-top:1px solid var(--line); padding-top:14px; font-size:.92rem; color:var(--soft); }
+@media (max-width:720px) { main { padding:22px 16px 44px; } .two { grid-template-columns:minmax(0,1fr); gap:0; } .rows button { grid-template-columns:minmax(0,1fr) 132px; gap:4px 10px; } .rows .bar { grid-column:1 / -1; grid-row:2; } .dots i { width:7px; height:7px; } .dots { gap:2px; } }
+</style></head><body><main id="app"></main>
+<script>
+const D = /*DATA*/null, app = document.getElementById("app");
+const el = (t, p = {}, ...k) => { const e = document.createElement(t); for (const [a, v] of Object.entries(p)) a.startsWith("aria-") || a === "style" ? e.setAttribute(a, v) : e[a] = v; e.append(...k.filter(x => x != null && x !== "")); return e; };
+const n = x => x.toLocaleString("en-US"), pts = x => (Math.round(1000 * x) < 0 ? "\u2212" : "+") + Math.abs(100 * x).toFixed(1);
+const tone = r => r.verdict === "worse" ? "worse" : r.verdict === "better" ? "better" : "flat";
+let now = 0;
+const top_ = el("section"), listBox = el("section"), more = el("section");
+app.append(top_, listBox, more);
+const reach = Math.max(.05, ...D.reports.map(r => Math.min(.15, Math.max(-r.low, r.high)))) * 1.04;
+const at = v => (50 + 50 * Math.max(-1, Math.min(1, v / reach))).toFixed(2) + "%";
+function bar(r) {
+  return el("span", { className:"bar", style:`display:block;background-size:${50 * Math.min(1, r.limit / reach)}% 100%;background-position:${(() => { const w = 50 * Math.min(1, r.limit / reach), left = 50 - w; return (left / (100 - w) * 100).toFixed(2); })()}% 0` },
+    el("em", { style:"left:50%" }), el("u", { className:tone(r), style:`left:${at(r.low)};width:calc(${at(r.high)} - ${at(r.low)})` }), el("s", { className:tone(r), style:`left:${at(r.change)}` }));
+}
+function dots(k, per) { k = Math.ceil(k / per); const box = el("div", { className:"dots", "aria-hidden":"true" }); for (let i = 0; i < k; i++) box.append(el("i")); return box; }
+function cases(title, rows, total) {
+  if (!rows.length) return el("div", {}, el("h2", {}, title), el("p", { className:"soft" }, "None."));
+  const words = rows.some(r => r.question), said = rows.some(r => r.was.length);
+  const make = list => el("table", {}, el("thead", {}, el("tr", {}, el("th", {}, words ? "Question" : "Case"), said ? el("th", {}, "Before") : null, said ? el("th", {}, "After") : null, el("th", {}, "Score"))),
+    el("tbody", {}, ...list.map(r => el("tr", {}, el("td", {}, r.question || r.id), said ? el("td", {}, r.was.join(", ")) : null, said ? el("td", {}, r.now.join(", ")) : null, el("td", { className:"num" }, `${Math.round(100 * r.before)} to ${Math.round(100 * r.after)}`)))));
+  return el("div", {}, el("h2", {}, title), make(rows.slice(0, 6)), rows.length > 6 ? el("details", {}, el("summary", {}, `Show ${n(rows.length - 6)} more` + (total > rows.length ? ` (${n(total)} in all)` : "")), make(rows.slice(6))) : null);
+}
+function draw() {
+  const r = D.reports[now], per = Math.max(1, Math.ceil(Math.max(r.broke, r.fixed) / 400));
+  top_.replaceChildren(
+    el("p", { className:"soft" }, r.name + (r.about ? ". " + r.about + "." : "")),
+    el("h1", {}, "This change broke ", el("span", { className:"b" }, `${n(r.broke)} answers`), " and fixed ", el("span", { className:"f" }, n(r.fixed)), "."),
+    el("p", {}, el("strong", {}, { worse:"Worse. ", better:"Better. ", "no big drop":"No big drop. ", "cannot tell":"Cannot tell. " }[r.verdict]), r.sentence),
+    el("div", { className:"pile" }, el("div", {}, el("strong", { className:"b" }, "Broke"), dots(r.broke, per)), el("div", {}, el("strong", { className:"f" }, "Fixed"), dots(r.fixed, per))),
+    el("p", { className:"soft num" }, `${per > 1 ? `One dot is ${per} answers. ` : ""}Score ${(100 * r.score_before).toFixed(1)} before, ${(100 * r.score_after).toFixed(1)} after, over ${n(r.cases)} cases. Another ${n(r.reworded)} answers changed but kept their score.`),
+    r.padded ? el("p", {}, `${n(r.padded)} of the broken answers still contain the old answer with text added, so check the format first.`) : "",
+    r.small_tests.length ? el("div", {}, el("h2", {}, "Would a smaller test have caught it?"), el("p", {}, "Chance that the average shows no drop, so the change looks fine to ship:"),
+      el("div", { className:"small num" }, ...r.small_tests.map(s => el("div", {}, el("b", {}, `${Math.round(100 * s.looks_fine)}%`), `with ${s.cases} cases`)))) : "");
+  const groups = r.groups.length ? el("div", {}, el("h2", {}, "Where it moved"), el("table", { className:"num" }, el("thead", {}, el("tr", {}, ...["Group", "Cases", "Change", "Likely range"].map(t => el("th", {}, t)))),
+    el("tbody", {}, ...r.groups.map(g => el("tr", {}, el("td", {}, g.name || "(no group)"), el("td", {}, n(g.cases)), el("td", {}, pts(g.change)), el("td", {}, `${pts(g.low)}, ${pts(g.high)}`)))))) : "";
+  more.replaceChildren(groups, el("div", { className:"two" }, cases("Cases it broke", r.broke_cases, r.broke), cases("Cases it fixed", r.fixed_cases, r.fixed)),
+    el("footer", {}, el("p", {}, "\"Likely\" means a 95% interval on the same cases before and after. No language model judged these answers."), D.source ? el("p", {}, D.source) : null));
+  listBox.querySelectorAll("button").forEach((b, i) => b.setAttribute("aria-pressed", i === now));
+}
+if (D.reports.length > 1) {
+  listBox.append(el("h2", {}, "Pick a change"), el("p", { className:"soft" }, `Each line shows where the real change is likely to be. Left of the middle is a drop. The shaded part is a drop of up to ${100 * D.reports[0].limit} points. Changes past ${Math.round(100 * reach)} points sit at the edge.`),
+    el("ul", { className:"rows" }, ...D.reports.map((r, i) => el("li", {}, el("button", { type:"button", onclick() { now = i; draw(); scrollTo({ top:0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); } }, el("span", {}, r.name), bar(r), el("span", { className:"tag" }, el("b", { className:"num" }, pts(r.change)), " " + r.verdict))))));
+}
+draw();
+</script></body></html>
